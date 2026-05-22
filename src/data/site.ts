@@ -1,0 +1,26 @@
+export const siteConfig = {
+  name: "BW's Construction",
+  legalName: "BW's Construction, LLC",
+  phone: "208-790-7205",
+  phoneHref: "tel:+12087907205",
+  email: "bwsconstruction222@outlook.com",
+  emailHref: "mailto:bwsconstruction222@outlook.com",
+  hours: "Monday - Friday, 8am - 5pm",
+  license: "Licensed, Bonded & Insured",
+  address: "Kendrick, Idaho",
+  city: "Kendrick",
+  state: "Idaho",
+  stateAbbr: "ID",
+  fullLocation: "North Idaho",
+  yearEstablished: 2015,
+  googleRating: 5.0,
+  googleReviewCount: 3,
+  googleReviewUrl: "https://share.google/YWB2diISIglArzbNN",
+  facebookUrl: "https://www.facebook.com/bwsconstructionllc",
+  instagramUrl: "",
+  tagline: "Trusted Roofing & Construction Contractor in North Idaho",
+  description:
+    "Professional roofing, remodeling, and construction services for homes and businesses in North Idaho. Licensed, bonded, and insured.",
+  mapEmbedUrl:
+    "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14176.550890293478!2d-116.9282206!3d46.5506825!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x54a0317867491c83%3A0xd2506fb436f1436e!2sBW's%20Construction%2C%20LLC!5e1!3m2!1sen!2sus!4v1779469820047!5m2!1sen!2sus",
+} as const;
