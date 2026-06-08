@@ -47,7 +47,7 @@ export function Hero({
                 <>
                   Top-Rated Roofing & Construction Contractor in{" "}
                   <span className="text-primary-300">
-                    {siteConfig.city}, {siteConfig.stateAbbr}
+                    {siteConfig.fullLocation}
                   </span>
                 </>
               )}
